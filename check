@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Run the unit tests offline. Writes nothing.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest -q tests.test_lm_eval_results_check
+set +e
+python3 -B -m lm_eval_results_check >/dev/null 2>&1
+code=$?
+set -e
+if [ "$code" -ne 2 ]; then
+  echo "check: expected exit 2 with no arguments, got $code" >&2
+  exit 1
+fi
+echo "check: OK"
