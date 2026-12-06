@@ -1,0 +1,53 @@
+{
+  "results": {
+    "suite": {
+      "alias": "suite",
+      "acc,none": 0.45714285714285713,
+      "acc_stderr,none": 0.02
+    },
+    "alpha": {
+      "alias": " - alpha",
+      "acc,none": 0.55,
+      "acc_stderr,none": 0.05,
+      "acc_norm,none": 0.61,
+      "acc_norm_stderr,none": 0.04902071300001973
+    },
+    "beta": {
+      "alias": " - beta",
+      "acc,none": 0.42,
+      "acc_stderr,none": 0.03127799950463661
+    },
+    "gamma": {
+      "alias": "gamma",
+      "acc,none": 0.737,
+      "acc_stderr,none": 0.013929286594259774
+    }
+  },
+  "configs": {
+    "alpha": {
+      "task": "alpha"
+    },
+    "beta": {
+      "task": "beta"
+    },
+    "gamma": {
+      "task": "gamma"
+    }
+  },
+  "versions": {
+    "suite": "N/A",
+    "alpha": 1.0,
+    "beta": 1.0,
+    "gamma": 2.0
+  },
+  "n-shot": {
+    "alpha": 0,
+    "beta": 0,
+    "gamma": 0
+  },
+  "config": {
+    "model": "synthetic-demo",
+    "limit": null
+  },
+  "git_hash": "abc1234"
+}
